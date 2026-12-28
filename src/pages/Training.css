@@ -1,0 +1,648 @@
+
+/* ==========================================
+   MAJOR COMPUTERS GLOBAL SERVICES
+   Computer Training Page Styles
+========================================== */
+
+/* 1. TRAINING HERO */
+
+.training-hero {
+  padding: 90px 0;
+  background:
+    radial-gradient(
+      circle at 85% 20%,
+      rgba(21, 150, 83, 0.13),
+      transparent 30%
+    ),
+    linear-gradient(120deg, #edf7f0, #ffffff 75%);
+}
+
+.training-hero-content {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 65px;
+  align-items: center;
+}
+
+.training-hero h1 {
+  max-width: 620px;
+  color: var(--primary-green);
+  font-size: clamp(2.6rem, 5vw, 4rem);
+  line-height: 1.12;
+  letter-spacing: -1.5px;
+  margin-bottom: 22px;
+}
+
+.training-hero h1 span,
+.training-intro h2 span {
+  color: var(--secondary-green);
+}
+
+.training-hero-text > p {
+  max-width: 570px;
+  color: var(--muted-text);
+  font-size: 1.06rem;
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+
+/* 2. HERO ACTIONS */
+
+.training-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.training-primary-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 22px;
+  background: var(--primary-green);
+  color: var(--white);
+  border-radius: 9px;
+  font-weight: 700;
+  box-shadow: 0 7px 18px rgba(7, 92, 53, 0.12);
+}
+
+.training-primary-link:hover {
+  background: var(--secondary-green);
+  transform: translateY(-3px);
+}
+
+.training-secondary-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 20px;
+  border: 1px solid #cbded0;
+  border-radius: 9px;
+  color: var(--primary-green);
+  font-size: 0.93rem;
+  font-weight: 700;
+}
+
+.training-secondary-link:hover {
+  background: #eaf5ee;
+  border-color: var(--secondary-green);
+}
+
+
+/* 3. HERO TRUST INDICATORS */
+
+.training-trust {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.training-trust span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--primary-green);
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.training-trust svg {
+  color: var(--secondary-green);
+}
+
+
+/* 4. HERO VISUAL */
+
+.training-hero-visual {
+  position: relative;
+  min-height: 370px;
+  padding: 45px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+  border-radius: 24px;
+
+  background:
+    radial-gradient(
+      circle at 80% 15%,
+      rgba(255, 255, 255, 0.15),
+      transparent 30%
+    ),
+    linear-gradient(145deg, #075c35, #159653);
+
+  box-shadow: 0 25px 55px rgba(7, 92, 53, 0.17);
+  color: var(--white);
+}
+
+.training-visual-icon {
+  position: absolute;
+  top: 48px;
+  right: 45px;
+  width: 115px;
+  height: 115px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.1);
+  transform: rotate(8deg);
+}
+
+.training-visual-content {
+  position: relative;
+  z-index: 1;
+}
+
+.training-visual-content > span {
+  color: #bde7cc;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.training-visual-content h2 {
+  max-width: 350px;
+  margin: 12px 0;
+  color: var(--white);
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+.training-visual-content p {
+  color: #e0f2e6;
+}
+
+.training-visual-badge {
+  position: absolute;
+  top: 30px;
+  left: 30px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 14px;
+  background: rgba(255, 255, 255, 0.13);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 30px;
+  font-size: 0.82rem;
+}
+
+
+/* 5. TRAINING INTRODUCTION */
+
+.training-intro-content {
+  display: grid;
+  grid-template-columns: 1fr 0.8fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.training-intro h2 {
+  max-width: 550px;
+  color: var(--primary-green);
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  line-height: 1.2;
+}
+
+.training-intro-content > p {
+  color: var(--muted-text);
+  line-height: 1.9;
+}
+
+
+/* 6. PROGRAMME SECTION */
+
+.programmes-section {
+  background: #f7faf8;
+}
+
+.programmes-heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 55px;
+}
+
+.programmes-heading h2 {
+  color: var(--primary-green);
+  font-size: clamp(1.9rem, 3vw, 2.5rem);
+  margin-bottom: 10px;
+}
+
+.programmes-heading p {
+  color: var(--muted-text);
+}
+
+
+/* 7. PROGRAMME GRID */
+
+.programmes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  align-items: stretch;
+}
+
+
+/* 8. PROGRAMME CARDS */
+
+.programme-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 30px;
+
+  background: var(--white);
+  border: 1px solid #e5eee8;
+  border-radius: 18px;
+
+  box-shadow: 0 8px 30px rgba(7, 92, 53, 0.045);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.programme-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(21, 150, 83, 0.35);
+  box-shadow: 0 20px 45px rgba(7, 92, 53, 0.1);
+}
+
+.programme-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 19px;
+}
+
+.programme-icon {
+  width: 56px;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  color: var(--primary-green);
+  background: linear-gradient(135deg, #eaf5ee, #d8eee1);
+  border: 1px solid rgba(21, 150, 83, 0.08);
+  border-radius: 15px;
+
+  transition:
+    color 0.3s ease,
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.programme-card:hover .programme-icon {
+  color: var(--white);
+  background: var(--primary-green);
+  transform: scale(1.06);
+}
+
+.programme-number {
+  color: #cbd9cf;
+  font-size: 1.4rem;
+  font-weight: 800;
+}
+
+
+/* 9. PROGRAMME HIGHLIGHTS */
+
+.programme-highlight {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  align-self: flex-start;
+
+  margin-bottom: 14px;
+  padding: 6px 11px;
+
+  color: #087744;
+  background: #edf7f0;
+  border-radius: 30px;
+
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+.programme-highlight svg {
+  color: var(--secondary-green);
+}
+
+
+/* 10. PROGRAMME DURATION */
+
+.programme-duration {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  align-self: flex-start;
+
+  padding: 7px 12px;
+  background: #f0f7f2;
+  color: var(--primary-green);
+  border-radius: 30px;
+
+  font-size: 0.8rem;
+  font-weight: 700;
+  margin-bottom: 17px;
+}
+
+.programme-duration svg {
+  color: var(--secondary-green);
+}
+
+
+/* 11. PROGRAMME INFORMATION */
+
+.programme-card h3 {
+  color: var(--primary-green);
+  font-size: 1.25rem;
+  line-height: 1.4;
+  margin-bottom: 12px;
+}
+
+.programme-description {
+  color: var(--muted-text);
+  font-size: 0.93rem;
+  line-height: 1.75;
+  margin-bottom: 25px;
+}
+
+.programme-curriculum h4,
+.programme-bonus h4 {
+  color: var(--primary-green);
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+}
+
+
+/* 12. MAIN CURRICULUM CHECKLIST */
+
+.programme-curriculum ul {
+  list-style: none;
+  margin: 0 0 25px;
+  padding: 0;
+}
+
+.programme-curriculum li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+
+  color: #526157;
+  font-size: 0.88rem;
+  line-height: 1.6;
+
+  margin-bottom: 13px;
+}
+
+.programme-curriculum li svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: var(--secondary-green);
+}
+
+
+/* 13. BONUS LEARNING TOPICS */
+
+.programme-bonus {
+  padding: 18px;
+  margin-bottom: 24px;
+  background: #f4f9f5;
+  border: 1px solid #e7f0e9;
+  border-radius: 12px;
+}
+
+.programme-bonus h4 {
+  margin-bottom: 13px;
+}
+
+.programme-bonus ul {
+  display: grid;
+  gap: 9px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.programme-bonus li {
+  position: relative;
+  padding-left: 17px;
+  color: var(--muted-text);
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+.programme-bonus li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 9px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--secondary-green);
+}
+
+
+/* 14. PROGRAMME ENQUIRY */
+
+.programme-enquiry {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+
+  margin-top: auto;
+  padding: 17px 0 0;
+
+  border-top: 1px solid #edf1ee;
+
+  color: var(--primary-green);
+  font-weight: 700;
+  font-size: 0.88rem;
+}
+
+.programme-enquiry:hover {
+  color: var(--secondary-green);
+}
+
+.programme-enquiry svg:last-child {
+  flex-shrink: 0;
+  transition: transform 0.25s ease;
+}
+
+.programme-enquiry:hover svg:last-child {
+  transform: translate(4px, -3px);
+}
+
+
+/* 15. TRAINING CALL TO ACTION */
+
+.training-cta-section {
+  padding: 80px 0;
+}
+
+.training-cta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+
+  padding: 50px;
+
+  color: var(--white);
+  background: var(--primary-green);
+  border-radius: 22px;
+
+  box-shadow: 0 18px 45px rgba(7, 92, 53, 0.13);
+}
+
+.training-cta > div > span {
+  color: #b9e5c9;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.training-cta h2 {
+  max-width: 600px;
+  color: var(--white);
+  font-size: clamp(1.7rem, 3vw, 2.3rem);
+  margin: 12px 0;
+}
+
+.training-cta p {
+  color: #d8eee1;
+  line-height: 1.8;
+}
+
+.training-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  flex-shrink: 0;
+  padding: 16px 23px;
+
+  background: var(--white);
+  color: var(--primary-green);
+
+  border-radius: 9px;
+  font-weight: 700;
+}
+
+.training-whatsapp:hover {
+  transform: translateY(-3px);
+  background: #eaf5ee;
+}
+
+
+/* 16. RESPONSIVE DESIGN */
+
+@media (max-width: 1100px) {
+  .training-hero-content {
+    grid-template-columns: 1fr 0.85fr;
+    gap: 35px;
+  }
+
+  .programmes-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .training-hero-content,
+  .training-intro-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .training-hero {
+    padding: 65px 0;
+  }
+
+  .training-hero-visual {
+    min-height: 320px;
+  }
+
+  .training-hero-actions {
+    align-items: stretch;
+  }
+
+  .training-primary-link,
+  .training-secondary-link {
+    width: 100%;
+  }
+
+  .training-trust {
+    gap: 13px;
+  }
+
+  .programmes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .programme-card {
+    padding: 27px;
+  }
+
+  .training-cta {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 35px 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .training-hero-visual {
+    min-height: 290px;
+    padding: 28px;
+  }
+
+  .training-visual-icon {
+    width: 85px;
+    height: 85px;
+    right: 28px;
+  }
+
+  .training-visual-badge {
+    top: 20px;
+    left: 20px;
+  }
+
+  .training-visual-content h2 {
+    font-size: 1.7rem;
+  }
+
+  .programme-card {
+    padding: 23px;
+  }
+
+  .training-cta {
+    padding: 30px 22px;
+  }
+
+  .training-whatsapp {
+    width: 100%;
+  }
+}
+
+
+/* 17. REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .programme-card,
+  .programme-icon,
+  .programme-enquiry,
+  .training-primary-link,
+  .training-secondary-link,
+  .training-whatsapp {
+    transition: none;
+  }
+}

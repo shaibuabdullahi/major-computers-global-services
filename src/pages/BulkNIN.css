@@ -1,0 +1,984 @@
+
+/* ==========================================
+   MAJOR COMPUTERS GLOBAL SERVICES
+   BULK NIN ENROLMENT PAGE
+========================================== */
+
+.bulk-nin-page {
+  overflow: hidden;
+  background: var(--white);
+}
+
+/* ==========================================
+   1. HERO SECTION
+========================================== */
+
+.bulk-nin-hero {
+  position: relative;
+  padding: 95px 0;
+  background:
+    radial-gradient(
+      circle at 85% 15%,
+      rgba(21, 150, 83, 0.13),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 5% 90%,
+      rgba(7, 92, 53, 0.06),
+      transparent 30%
+    ),
+    linear-gradient(130deg, #f0f7f2, #ffffff 75%);
+}
+
+.bulk-nin-hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.bulk-nin-eyebrow {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: var(--secondary-green);
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+}
+
+.bulk-nin-hero-content h1 {
+  max-width: 650px;
+  margin-bottom: 22px;
+  color: var(--primary-green);
+  font-size: clamp(2.45rem, 5vw, 3.85rem);
+  line-height: 1.13;
+  letter-spacing: -1.8px;
+}
+
+.bulk-nin-hero-content h1 span {
+  color: var(--secondary-green);
+}
+
+.bulk-nin-hero-content > p {
+  max-width: 590px;
+  margin-bottom: 29px;
+  color: var(--muted-text);
+  font-size: 1.04rem;
+  line-height: 1.9;
+}
+
+/* Hero buttons */
+
+.bulk-nin-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.bulk-nin-primary-button,
+.bulk-nin-secondary-button,
+.bulk-nin-cta-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 50px;
+  padding: 14px 21px;
+  border-radius: 9px;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.bulk-nin-primary-button {
+  color: var(--white);
+  background: var(--primary-green);
+  box-shadow: 0 8px 20px rgba(7, 92, 53, 0.14);
+}
+
+.bulk-nin-primary-button:hover {
+  background: var(--secondary-green);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(7, 92, 53, 0.18);
+}
+
+.bulk-nin-secondary-button {
+  color: var(--primary-green);
+  border: 1px solid #cbded1;
+  background: var(--white);
+}
+
+.bulk-nin-secondary-button:hover {
+  border-color: var(--secondary-green);
+  background: #eaf5ee;
+}
+
+.bulk-nin-trust-note {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 27px;
+  color: var(--primary-green);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.bulk-nin-trust-note svg {
+  flex-shrink: 0;
+  color: var(--secondary-green);
+}
+
+/* ==========================================
+   2. HERO VISUAL
+========================================== */
+
+.bulk-nin-visual {
+  position: relative;
+  padding: 17px;
+}
+
+.bulk-nin-visual-decoration {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  width: 180px;
+  height: 180px;
+  border: 1px solid rgba(21, 150, 83, 0.18);
+  border-radius: 30px;
+  transform: rotate(8deg);
+}
+
+.bulk-nin-visual-main {
+  position: relative;
+  z-index: 1;
+  min-height: 405px;
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 24px;
+  color: var(--white);
+  background:
+    radial-gradient(
+      circle at 90% 5%,
+      rgba(255, 255, 255, 0.12),
+      transparent 35%
+    ),
+    linear-gradient(145deg, #075c35, #159653);
+  box-shadow: 0 25px 55px rgba(7, 92, 53, 0.17);
+}
+
+.bulk-nin-visual-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.bulk-nin-visual-icon {
+  width: 65px;
+  height: 65px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.13);
+}
+
+.bulk-nin-visual-status {
+  padding: 8px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 30px;
+  color: #d3f2dd;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.7px;
+}
+
+.bulk-nin-visual-label {
+  color: #c6f1d5;
+  font-size: 0.73rem;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.bulk-nin-visual-main h2 {
+  max-width: 390px;
+  margin: 12px 0;
+  color: var(--white);
+  font-size: 2rem;
+  line-height: 1.28;
+}
+
+.bulk-nin-visual-main > p {
+  max-width: 390px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.93rem;
+  line-height: 1.8;
+}
+
+.bulk-nin-visual-divider {
+  height: 1px;
+  margin: 27px 0 22px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.bulk-nin-visual-stat {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.bulk-nin-visual-stat div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.bulk-nin-visual-stat svg {
+  color: #bde7cc;
+}
+
+.bulk-nin-visual-stat span {
+  color: var(--white);
+  font-size: 0.79rem;
+  font-weight: 700;
+}
+
+.bulk-nin-floating-icon {
+  position: absolute;
+  z-index: 2;
+  top: -5px;
+  right: 0;
+  width: 62px;
+  height: 62px;
+  display: grid;
+  place-items: center;
+  border: 5px solid var(--white);
+  border-radius: 18px;
+  background: var(--white);
+  color: var(--secondary-green);
+  box-shadow: var(--shadow-md);
+}
+
+/* ==========================================
+   3. SECTION HEADINGS
+========================================== */
+
+.bulk-nin-section-heading {
+  max-width: 720px;
+  margin: 0 auto 48px;
+  text-align: center;
+}
+
+.bulk-nin-section-heading h2 {
+  margin-bottom: 15px;
+  color: var(--primary-green);
+  font-size: clamp(1.95rem, 3.5vw, 2.7rem);
+  line-height: 1.22;
+  letter-spacing: -0.8px;
+}
+
+.bulk-nin-section-heading p {
+  color: var(--muted-text);
+  font-size: 0.97rem;
+  line-height: 1.85;
+}
+
+/* ==========================================
+   4. BENEFICIARY CARDS
+========================================== */
+
+.bulk-nin-beneficiaries {
+  background: var(--white);
+}
+
+.bulk-nin-beneficiary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 21px;
+}
+
+.bulk-nin-beneficiary-card {
+  min-width: 0;
+  padding: 27px 23px;
+  border: 1px solid #e5eee8;
+  border-radius: 17px;
+  background: var(--white);
+  box-shadow: 0 6px 22px rgba(7, 92, 53, 0.035);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.bulk-nin-beneficiary-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(21, 150, 83, 0.35);
+  box-shadow: var(--shadow-md);
+}
+
+.bulk-nin-beneficiary-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 23px;
+}
+
+.bulk-nin-card-icon {
+  width: 57px;
+  height: 57px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(21, 150, 83, 0.1);
+  border-radius: 15px;
+  background: linear-gradient(135deg, #eaf5ee, #d8eee1);
+  color: var(--secondary-green);
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.bulk-nin-beneficiary-card:hover .bulk-nin-card-icon {
+  color: var(--white);
+  background: var(--primary-green);
+  transform: scale(1.05);
+}
+
+.bulk-nin-beneficiary-top > span {
+  color: #cbd9cf;
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+
+.bulk-nin-beneficiary-card h3 {
+  margin-bottom: 11px;
+  color: var(--primary-green);
+  font-size: 1.08rem;
+  line-height: 1.4;
+}
+
+.bulk-nin-beneficiary-card p {
+  color: var(--muted-text);
+  font-size: 0.88rem;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   5. BENEFITS SECTION
+========================================== */
+
+.bulk-nin-benefits {
+  background: var(--soft-background);
+}
+
+.bulk-nin-benefits-grid {
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.bulk-nin-benefits-content h2 {
+  max-width: 570px;
+  margin-bottom: 19px;
+  color: var(--primary-green);
+  font-size: clamp(2rem, 3.5vw, 2.8rem);
+  line-height: 1.22;
+  letter-spacing: -0.8px;
+}
+
+.bulk-nin-benefits-content > p {
+  margin-bottom: 25px;
+  color: var(--muted-text);
+  line-height: 1.85;
+}
+
+.bulk-nin-benefit-list {
+  display: grid;
+  gap: 16px;
+}
+
+.bulk-nin-benefit-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  color: #405349;
+  font-size: 0.92rem;
+  line-height: 1.65;
+}
+
+.bulk-nin-benefit-item svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--secondary-green);
+}
+
+.bulk-nin-benefits-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 28px;
+  color: var(--primary-green);
+  font-size: 0.91rem;
+  font-weight: 800;
+}
+
+.bulk-nin-benefits-link:hover {
+  color: var(--secondary-green);
+}
+
+.bulk-nin-benefits-link svg {
+  transition: transform 0.25s ease;
+}
+
+.bulk-nin-benefits-link:hover svg {
+  transform: translateX(4px);
+}
+
+/* Benefits visual */
+
+.bulk-nin-benefits-visual {
+  position: relative;
+  padding: 25px;
+  border-radius: 25px;
+  background:
+    radial-gradient(
+      circle at 90% 10%,
+      rgba(255, 255, 255, 0.12),
+      transparent 30%
+    ),
+    linear-gradient(145deg, #075c35, #159653);
+  box-shadow: var(--shadow-lg);
+}
+
+.bulk-nin-benefits-card {
+  padding: 37px 30px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.09);
+  color: var(--white);
+  text-align: center;
+}
+
+.bulk-nin-benefits-card-icon {
+  width: 76px;
+  height: 76px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 22px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.13);
+  color: #d1f3dd;
+}
+
+.bulk-nin-benefits-card-label {
+  display: block;
+  margin-bottom: 12px;
+  color: #c6f1d5;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.bulk-nin-benefits-card h3 {
+  margin-bottom: 14px;
+  color: var(--white);
+  font-size: 1.55rem;
+  line-height: 1.35;
+}
+
+.bulk-nin-benefits-card p {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.92rem;
+  line-height: 1.8;
+}
+
+.bulk-nin-benefits-divider {
+  height: 1px;
+  margin: 27px 0;
+  background: rgba(255, 255, 255, 0.23);
+}
+
+.bulk-nin-benefits-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.bulk-nin-benefits-brand strong {
+  color: var(--white);
+  font-size: 0.9rem;
+  letter-spacing: 1.2px;
+}
+
+.bulk-nin-benefits-brand span {
+  color: #d3f2dd;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.bulk-nin-benefits-brand small {
+  margin-top: 7px;
+  color: #c6f1d5;
+  font-size: 0.8rem;
+  font-style: italic;
+}
+
+/* ==========================================
+   6. ENQUIRY PROCESS
+========================================== */
+
+.bulk-nin-process {
+  background: var(--white);
+}
+
+.bulk-nin-process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 21px;
+}
+
+.bulk-nin-process-card {
+  position: relative;
+  min-width: 0;
+  padding: 26px 22px;
+  border: 1px solid #e5eee8;
+  border-radius: 17px;
+  background: var(--white);
+  box-shadow: 0 6px 22px rgba(7, 92, 53, 0.035);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.bulk-nin-process-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(21, 150, 83, 0.3);
+  box-shadow: var(--shadow-md);
+}
+
+.bulk-nin-process-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 23px;
+}
+
+.bulk-nin-process-icon {
+  width: 53px;
+  height: 53px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: #eaf5ee;
+  color: var(--secondary-green);
+}
+
+.bulk-nin-step-number {
+  color: #cbd9cf;
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.bulk-nin-process-card h3 {
+  margin-bottom: 11px;
+  color: var(--primary-green);
+  font-size: 1.08rem;
+  line-height: 1.4;
+}
+
+.bulk-nin-process-card p {
+  color: var(--muted-text);
+  font-size: 0.87rem;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   7. PRIVACY NOTICE
+========================================== */
+
+.bulk-nin-privacy {
+  padding: 35px 0;
+  background: #eaf5ee;
+}
+
+.bulk-nin-privacy-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 19px;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 25px 28px;
+  border: 1px solid #d7e9dc;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.bulk-nin-privacy-icon {
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: #d9eee0;
+  color: var(--primary-green);
+}
+
+.bulk-nin-privacy-label {
+  display: inline-block;
+  margin-bottom: 7px;
+  color: var(--secondary-green);
+  font-size: 0.71rem;
+  font-weight: 800;
+  letter-spacing: 1.1px;
+}
+
+.bulk-nin-privacy-content h3 {
+  margin-bottom: 9px;
+  color: var(--primary-green);
+  font-size: 1.12rem;
+}
+
+.bulk-nin-privacy-content p {
+  color: #52665a;
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   8. FINAL CALL TO ACTION
+========================================== */
+
+.bulk-nin-cta {
+  position: relative;
+  padding: 85px 0;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 90% 10%,
+      rgba(255, 255, 255, 0.12),
+      transparent 30%
+    ),
+    linear-gradient(120deg, #075c35, #159653);
+  text-align: center;
+}
+
+.bulk-nin-cta-content {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.bulk-nin-cta .bulk-nin-eyebrow {
+  color: #c6f1d5;
+}
+
+.bulk-nin-cta h2 {
+  margin-bottom: 15px;
+  color: var(--white);
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  line-height: 1.2;
+  letter-spacing: -0.8px;
+}
+
+.bulk-nin-cta p {
+  max-width: 650px;
+  margin: 0 auto 27px;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 0.97rem;
+  line-height: 1.85;
+}
+
+.bulk-nin-cta-button {
+  color: var(--primary-green);
+  background: var(--white);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+.bulk-nin-cta-button:hover {
+  transform: translateY(-3px);
+  background: #eaf5ee;
+}
+
+.bulk-nin-cta-tagline {
+  display: block;
+  margin-top: 25px;
+  color: #d3f2dd;
+  font-size: 0.84rem;
+  font-style: italic;
+}
+
+/* ==========================================
+   9. RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 1100px) {
+  .bulk-nin-hero-grid {
+    gap: 35px;
+  }
+
+  .bulk-nin-beneficiary-grid,
+  .bulk-nin-process-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .bulk-nin-benefits-grid {
+    gap: 38px;
+  }
+}
+
+@media (max-width: 768px) {
+  .bulk-nin-hero {
+    padding: 70px 0;
+  }
+
+  .bulk-nin-hero-grid,
+  .bulk-nin-benefits-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bulk-nin-visual {
+    max-width: 570px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .bulk-nin-benefits-visual {
+    max-width: 570px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .bulk-nin-benefits-grid {
+    gap: 40px;
+  }
+
+  .bulk-nin-cta {
+    padding: 70px 0;
+  }
+}
+
+@media (max-width: 560px) {
+  .bulk-nin-hero {
+    padding: 60px 0;
+  }
+
+  .bulk-nin-hero-content h1 {
+    font-size: clamp(2.2rem, 9vw, 2.8rem);
+    letter-spacing: -1px;
+  }
+
+  .bulk-nin-hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .bulk-nin-primary-button,
+  .bulk-nin-secondary-button {
+    width: 100%;
+  }
+
+  .bulk-nin-visual {
+    padding: 10px;
+  }
+
+  .bulk-nin-visual-main {
+    min-height: 365px;
+    padding: 27px 21px;
+  }
+
+  .bulk-nin-visual-main h2 {
+    font-size: 1.65rem;
+  }
+
+  .bulk-nin-visual-status {
+    font-size: 0.6rem;
+  }
+
+  .bulk-nin-visual-stat {
+    gap: 7px;
+  }
+
+  .bulk-nin-visual-stat span {
+    font-size: 0.7rem;
+  }
+
+  .bulk-nin-beneficiary-grid,
+  .bulk-nin-process-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bulk-nin-beneficiary-card,
+  .bulk-nin-process-card {
+    padding: 25px 22px;
+  }
+
+  .bulk-nin-benefits-visual {
+    padding: 15px;
+  }
+
+  .bulk-nin-benefits-card {
+    padding: 30px 20px;
+  }
+
+  .bulk-nin-privacy-content {
+    flex-direction: column;
+    gap: 14px;
+    padding: 22px 19px;
+  }
+
+  .bulk-nin-cta {
+    padding: 65px 0;
+  }
+
+  .bulk-nin-cta-button {
+    width: 100%;
+  }
+}
+
+/* ==========================================
+   10. REDUCED MOTION ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .bulk-nin-primary-button,
+  .bulk-nin-secondary-button,
+  .bulk-nin-beneficiary-card,
+  .bulk-nin-card-icon,
+  .bulk-nin-process-card,
+  .bulk-nin-benefits-link,
+  .bulk-nin-cta-button {
+    transition: none;
+  }
+}
+
+
+/* ==========================================
+   11. FINAL UI/UX POLISH
+========================================== */
+
+/* Consistent transitions and interaction feedback */
+.bulk-nin-primary-button,
+.bulk-nin-secondary-button,
+.bulk-nin-cta-button,
+.bulk-nin-benefits-link {
+  transition:
+    color 0.25s ease,
+    background 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.25s ease;
+}
+
+/* Clear keyboard navigation */
+.bulk-nin-page a:focus-visible {
+  outline: 3px solid #d71920;
+  outline-offset: 4px;
+  border-radius: 5px;
+}
+
+/* Improve hero visual balance */
+.bulk-nin-visual-main {
+  isolation: isolate;
+}
+
+.bulk-nin-visual-main::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  right: -55px;
+  bottom: -75px;
+  width: 210px;
+  height: 210px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+}
+
+.bulk-nin-visual-stat div {
+  min-width: 0;
+}
+
+/* Consistent beneficiary cards */
+.bulk-nin-beneficiary-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 245px;
+}
+
+.bulk-nin-beneficiary-card p {
+  flex: 1;
+}
+
+/* Consistent process cards */
+.bulk-nin-process-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 230px;
+}
+
+.bulk-nin-process-card p {
+  flex: 1;
+}
+
+/* Refined privacy notice */
+.bulk-nin-privacy-content {
+  box-shadow: 0 8px 25px rgba(7, 92, 53, 0.035);
+}
+
+.bulk-nin-privacy-content p {
+  margin-bottom: 0;
+}
+
+/* Refined CTA */
+.bulk-nin-cta-button:hover {
+  color: var(--primary-green);
+  box-shadow: 0 13px 28px rgba(0, 0, 0, 0.17);
+}
+
+/* Tablet adjustments */
+@media (max-width: 1100px) {
+  .bulk-nin-beneficiary-card,
+  .bulk-nin-process-card {
+    min-height: 215px;
+  }
+}
+
+/* Mobile adjustments */
+@media (max-width: 560px) {
+  .bulk-nin-section-heading {
+    margin-bottom: 34px;
+  }
+
+  .bulk-nin-section-heading h2,
+  .bulk-nin-benefits-content h2 {
+    line-height: 1.3;
+  }
+
+  .bulk-nin-beneficiary-card,
+  .bulk-nin-process-card {
+    min-height: auto;
+  }
+
+  .bulk-nin-visual-main {
+    border-radius: 19px;
+  }
+
+  .bulk-nin-visual-main::after {
+    width: 150px;
+    height: 150px;
+  }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .bulk-nin-visual-main::after {
+    display: none;
+  }
+}

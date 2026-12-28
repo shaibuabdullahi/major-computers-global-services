@@ -1,0 +1,849 @@
+
+/* ==========================================
+   MAJOR COMPUTERS GLOBAL SERVICES
+   TEAM MANAGEMENT
+========================================== */
+
+.team-management {
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+  color: #172b24;
+}
+
+/* ==========================================
+   1. PAGE HEADER
+========================================== */
+
+.team-page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.team-eyebrow {
+  display: inline-block;
+  margin-bottom: 9px;
+  color: #159653;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.team-page-header h1 {
+  margin: 0 0 8px;
+  color: #173d2b;
+  font-size: clamp(25px, 3vw, 32px);
+  font-weight: 800;
+  letter-spacing: -0.8px;
+}
+
+.team-page-header p {
+  margin: 0;
+  color: #78857e;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.team-add-button {
+  min-height: 46px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 0 19px;
+  border: none;
+  border-radius: 9px;
+  background: #075c35;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+  white-space: nowrap;
+}
+
+.team-add-button:hover {
+  background: #159653;
+  transform: translateY(-2px);
+}
+
+/* ==========================================
+   2. ALERT MESSAGES
+========================================== */
+
+.team-alert {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 13px 15px;
+  margin-bottom: 20px;
+  border-radius: 9px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.team-alert span {
+  flex: 1;
+}
+
+.team-alert button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3px;
+  border: none;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.team-alert-error {
+  border: 1px solid #f2caca;
+  background: #fff4f3;
+  color: #b42318;
+}
+
+.team-alert-success {
+  border: 1px solid #c7ead5;
+  background: #f0faf4;
+  color: #167342;
+}
+
+/* ==========================================
+   3. SUMMARY STATISTICS
+========================================== */
+
+.team-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 27px;
+}
+
+.team-stat-card {
+  min-height: 112px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  border: 1px solid #e9eee9;
+  border-radius: 13px;
+  background: #ffffff;
+  box-shadow: 0 3px 15px rgba(15, 60, 35, 0.035);
+}
+
+.team-stat-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+}
+
+.team-icon-total {
+  background: #eaf3ff;
+  color: #2563eb;
+}
+
+.team-icon-active {
+  background: #e9f8ef;
+  color: #159653;
+}
+
+.team-icon-inactive {
+  background: #fff4e5;
+  color: #d97706;
+}
+
+.team-stat-card span {
+  display: block;
+  margin-bottom: 6px;
+  color: #7c8981;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.team-stat-card h3 {
+  margin: 0;
+  color: #173d2b;
+  font-size: 27px;
+  font-weight: 800;
+}
+
+/* ==========================================
+   4. MAIN CONTENT CARD
+========================================== */
+
+.team-content-card {
+  padding: 25px;
+  border: 1px solid #e9eee9;
+  border-radius: 14px;
+  background: #ffffff;
+  box-shadow: 0 3px 18px rgba(15, 60, 35, 0.035);
+}
+
+.team-list-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.team-list-header h2 {
+  margin: 0 0 6px;
+  color: #173d2b;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.team-list-header p {
+  margin: 0;
+  color: #89938d;
+  font-size: 12px;
+}
+
+.team-refresh-button {
+  width: 39px;
+  height: 39px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #e5ebe6;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #075c35;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.team-refresh-button:hover {
+  background: #edf7f0;
+}
+
+.team-refresh-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ==========================================
+   5. SEARCH
+========================================== */
+
+.team-search-wrapper {
+  width: 100%;
+  max-width: 420px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 13px;
+  margin-bottom: 22px;
+  border: 1px solid #e5ebe6;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #8a968e;
+  transition: border-color 0.2s ease;
+}
+
+.team-search-wrapper:focus-within {
+  border-color: #159653;
+}
+
+.team-search-wrapper input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #263b30;
+  font-family: inherit;
+  font-size: 13px;
+}
+
+.team-search-wrapper input::placeholder {
+  color: #a4ada7;
+}
+
+/* ==========================================
+   6. TEAM MEMBERS TABLE
+========================================== */
+
+.team-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.team-table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.team-table thead {
+  background: #f6f9f6;
+}
+
+.team-table th {
+  padding: 14px 15px;
+  color: #748279;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.team-table td {
+  padding: 16px 15px;
+  border-bottom: 1px solid #edf1ed;
+  color: #647269;
+  font-size: 12px;
+  vertical-align: middle;
+}
+
+.team-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.team-table tbody tr:hover {
+  background: #fbfdfb;
+}
+
+/* Team member identity */
+
+.team-member-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 240px;
+}
+
+.team-member-avatar,
+.team-member-placeholder {
+  width: 45px;
+  height: 45px;
+  flex-shrink: 0;
+  border-radius: 50%;
+}
+
+.team-member-avatar {
+  object-fit: cover;
+  border: 2px solid #edf3ee;
+}
+
+.team-member-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #edf7f0;
+  color: #075c35;
+}
+
+.team-member-info strong {
+  display: block;
+  margin-bottom: 5px;
+  color: #263b30;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.team-member-info span {
+  display: block;
+  max-width: 200px;
+  overflow: hidden;
+  color: #99a39c;
+  font-size: 10px;
+  line-height: 1.5;
+  text-overflow: ellipsis;
+}
+
+/* Display order */
+
+.team-order-number {
+  display: inline-block;
+  min-width: 30px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  background: #f2f6f3;
+  color: #53675a;
+  font-size: 11px;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* Member status */
+
+.team-status {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px;
+  border-radius: 30px;
+  font-size: 10px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.team-status-active {
+  background: #e9f8ef;
+  color: #167342;
+}
+
+.team-status-inactive {
+  background: #fff4e5;
+  color: #b76a0b;
+}
+
+/* Action buttons */
+
+.team-action-buttons {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.team-action-buttons button {
+  width: 33px;
+  height: 33px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.team-action-edit {
+  background: #edf4ff;
+  color: #2563eb;
+}
+
+.team-action-edit:hover {
+  background: #dceaff;
+}
+
+.team-action-toggle {
+  background: #edf8f0;
+  color: #16834b;
+}
+
+.team-action-toggle:hover {
+  background: #d9f0e1;
+}
+
+.team-action-delete {
+  background: #fff0ef;
+  color: #d13b32;
+}
+
+.team-action-delete:hover {
+  background: #ffe0dd;
+}
+
+/* ==========================================
+   7. EMPTY AND LOADING STATES
+========================================== */
+
+.team-empty-state {
+  min-height: 230px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 15px;
+  color: #a1ada4;
+  text-align: center;
+}
+
+.team-empty-state h3 {
+  margin: 13px 0 7px;
+  color: #33483a;
+  font-size: 16px;
+}
+
+.team-empty-state p {
+  margin: 0 0 16px;
+  color: #89968d;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.team-empty-state .team-add-button {
+  margin-top: 8px;
+}
+
+.team-spinning {
+  animation: team-spin 1s linear infinite;
+}
+
+@keyframes team-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ==========================================
+   8. ADD / EDIT MODAL
+========================================== */
+
+.team-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+  overflow-y: auto;
+  background: rgba(12, 30, 20, 0.58);
+  backdrop-filter: blur(4px);
+}
+
+.team-modal {
+  width: 100%;
+  max-width: 700px;
+  max-height: calc(100vh - 50px);
+  overflow-y: auto;
+  border-radius: 15px;
+  background: #ffffff;
+  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.2);
+  animation: team-modal-enter 0.2s ease;
+}
+
+@keyframes team-modal-enter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.team-modal-header {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 24px 27px;
+  border-bottom: 1px solid #edf1ed;
+  background: #ffffff;
+}
+
+.team-modal-header h2 {
+  margin: 0 0 7px;
+  color: #173d2b;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.team-modal-header p {
+  margin: 0;
+  color: #89938d;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.team-modal-close {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #e9eee9;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #526258;
+  cursor: pointer;
+}
+
+.team-modal-close:hover {
+  background: #f2f6f3;
+}
+
+/* Form layout */
+
+.team-form {
+  padding: 25px 27px 27px;
+}
+
+.team-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.team-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.team-form-full {
+  grid-column: 1 / -1;
+}
+
+.team-form-group > label {
+  color: #33483a;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.team-form-group input:not([type="checkbox"]),
+.team-form-group textarea {
+  width: 100%;
+  padding: 12px 13px;
+  border: 1px solid #e1e9e2;
+  border-radius: 8px;
+  outline: none;
+  background: #ffffff;
+  color: #263b30;
+  font-family: inherit;
+  font-size: 12px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.team-form-group input:not([type="checkbox"]) {
+  min-height: 43px;
+}
+
+.team-form-group textarea {
+  resize: vertical;
+  min-height: 110px;
+  line-height: 1.7;
+}
+
+.team-form-group input:focus,
+.team-form-group textarea:focus {
+  border-color: #159653;
+  box-shadow: 0 0 0 3px rgba(21, 150, 83, 0.08);
+}
+
+.team-form-group small {
+  color: #98a39b;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+/* Profile photo preview */
+
+.team-photo-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.team-photo-preview > span {
+  color: #33483a;
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.team-photo-preview img {
+  width: 90px;
+  height: 90px;
+  border: 2px solid #e9eee9;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+/* Active checkbox */
+
+.team-form-publish {
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.team-checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  cursor: pointer;
+}
+
+.team-checkbox-label input {
+  width: 16px;
+  height: 16px;
+  accent-color: #075c35;
+  cursor: pointer;
+}
+
+.team-checkbox-label span {
+  color: #4e6255;
+  font-size: 11px;
+  font-weight: 650;
+  line-height: 1.5;
+}
+
+/* Form buttons */
+
+.team-form-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 11px;
+  padding-top: 24px;
+  margin-top: 25px;
+  border-top: 1px solid #edf1ed;
+}
+
+.team-form-actions button {
+  min-height: 42px;
+  padding: 0 20px;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.team-cancel-button {
+  border: 1px solid #e1e8e2;
+  background: #ffffff;
+  color: #5d6b61;
+}
+
+.team-cancel-button:hover {
+  background: #f5f8f5;
+}
+
+.team-save-button {
+  border: none;
+  background: #075c35;
+  color: #ffffff;
+}
+
+.team-save-button:hover {
+  background: #159653;
+}
+
+.team-form-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ==========================================
+   9. RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 900px) {
+  .team-stats-grid {
+    gap: 12px;
+  }
+
+  .team-stat-card {
+    gap: 11px;
+    padding: 16px;
+  }
+
+  .team-stat-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .team-content-card {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 650px) {
+  .team-page-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .team-page-header .team-add-button {
+    width: 100%;
+  }
+
+  .team-stats-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .team-stat-card {
+    min-height: 85px;
+  }
+
+  .team-content-card {
+    padding: 16px;
+  }
+
+  .team-list-header h2 {
+    font-size: 16px;
+  }
+
+  .team-search-wrapper {
+    max-width: none;
+  }
+
+  .team-modal-overlay {
+    align-items: flex-start;
+    padding: 12px;
+  }
+
+  .team-modal {
+    max-height: calc(100vh - 24px);
+    border-radius: 12px;
+  }
+
+  .team-modal-header {
+    padding: 19px;
+  }
+
+  .team-modal-header h2 {
+    font-size: 18px;
+  }
+
+  .team-form {
+    padding: 20px 19px;
+  }
+
+  .team-form-grid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .team-form-full {
+    grid-column: auto;
+  }
+
+  .team-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .team-form-actions button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 380px) {
+  .team-page-header h1 {
+    font-size: 24px;
+  }
+
+  .team-add-button {
+    padding: 0 13px;
+    font-size: 12px;
+  }
+
+  .team-content-card {
+    padding: 13px;
+  }
+}

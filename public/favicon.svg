@@ -1,0 +1,38 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <title>Major Computers Global Services</title>
+
+  <!-- White background for clear browser-tab visibility -->
+  <rect width="128" height="128" rx="24" fill="#ffffff"/>
+
+  <!-- Original-style green circular arcs -->
+  <path
+    d="M 35 20 A 53 53 0 1 1 35 108"
+    fill="none"
+    stroke="#075C35"
+    stroke-width="7"
+    stroke-linecap="round"
+  />
+  <path
+    d="M 43 26 A 45 45 0 1 1 43 102"
+    fill="none"
+    stroke="#159653"
+    stroke-width="3"
+    stroke-linecap="round"
+  />
+
+  <!-- Digital pixel squares -->
+  <g fill="#075C35">
+    <rect x="12" y="42" width="12" height="12" rx="2"/>
+    <rect x="27" y="28" width="13" height="13" rx="2"/>
+    <rect x="27" y="55" width="12" height="12" rx="2"/>
+    <rect x="43" y="42" width="11" height="11" rx="2"/>
+    <rect x="43" y="70" width="10" height="10" rx="2"/>
+  </g>
+
+  <!-- Stylised M symbol -->
+  <path
+    d="M 54 91 V 39 H 65 L 81 61 L 97 39 H 108 V 91 H 96 V 57 L 81 77 L 66 57 V 91 Z"
+    fill="#075C35"
+  />
+</svg>
